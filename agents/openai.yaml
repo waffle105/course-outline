@@ -1,0 +1,4 @@
+interface:
+  display_name: "课程大纲助手"
+  short_description: "从学习任务出发，协助梳理课程逻辑、三级大纲、实操安排与课时取舍"
+  default_prompt: "请使用 $course-outline，根据我的授课对象、目标和时长，协助我写出逻辑清楚、内容具体的课程大纲。"
